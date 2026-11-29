@@ -31,7 +31,7 @@ Every book is free to read and download under the [Creative Commons Attribution 
 | *Vector Humanities Editions* | Translations by the vector translation method, each naming its source edition, the scans it works from, and their rights status | Vector Book's *classic* design | "This book was vector translated." The Translator's Note describes how AI agents were used and what the translator decided |
 | *Contingencies* | New short works commissioned by the series. Authors keep their copyright, grant the series a non-exclusive right to publish, and release the work under CC BY 4.0 | *organic* or *vectors*, one per book, chosen by the author | How AI was used is stated in the preface |
 
-## Books in preparation
+## The books
 
 <table>
 <tr>
@@ -41,7 +41,8 @@ Every book is free to read and download under the [Creative Commons Attribution 
 <i>The Problem of Contingency</i><br>
 偶然性の問題 (Iwanami Shoten, 1935)<br>
 vector translated by David M. Berry<br>
-<sub>Vector Humanities Editions · preliminary edition in preparation</sub>
+<sub>Vector Humanities Editions · preliminary edition, version 1.1 · published November 2026</sub><br>
+<sub><a href="https://doi.org/10.5281/zenodo.24631692">doi:10.5281/zenodo.24631692</a></sub>
 </td>
 <td width="50%" align="center" valign="top">
 <img src="docs/img/cover-rang.png" alt="Cover of Historical Psychology of Carnival, Florens Christian Rang" width="300"><br><br>
@@ -54,7 +55,7 @@ with <i>Faith, Love and Industriousness: A Letter to Walther Rathenau</i><br>
 </tr>
 </table>
 
-Neither book has yet been accepted into the series. Each will receive an ISBN for each format and a DOI for each version as the last steps before release.
+*The Problem of Contingency* was published on Zenodo on 28 November 2026. The Rang translation is a pilot and has not yet been accepted into the series. A book receives an ISBN for each format and a DOI for each version as the last steps before release.
 
 <p align="center"><img src="docs/img/books.png" alt="The catalogue entry for The Problem of Contingency on the series page: cover, author, title, original title, translator, description and bibliographic details" width="860"></p>
 
