@@ -1,21 +1,15 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/mark-front-night.svg">
-    <img src="assets/mark-front-paper.svg" alt="Vector Humanities mark: Leonardo's rhombicuboctahedron from Pacioli's De divina proportione" width="96">
-  </picture>
+  <img src="assets/vh-mark.svg" alt="The Vector Humanities mark: V and H on the covers of a book set in a cube, its pages rising from the spine as vectors" width="110">
 </p>
 
 <h1 align="center"><i>Vector Humanities Editions</i> &amp; <i>Contingencies</i></h1>
 <p align="center">Two open series of books from Vector Humanities<br>
-<sub><a href="https://vector-humanities.github.io/books/">vector-humanities.github.io/books</a> · series editor David M. Berry, University of Sussex</sub></p>
+<sub><a href="https://vector-humanities.github.io/books/">vector-humanities.github.io/books</a><br>Series editor: David M. Berry, University of Sussex</sub></p>
 
 ---
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/img/title-dark.png">
-    <img src="docs/img/title-light.png" alt="The series page: the Vector Humanities mark, VECTOR HUMANITIES in spaced capitals, and the two series names, Vector Humanities Editions and Contingencies, in italic, joined by a red ampersand" width="860">
-  </picture>
+  <img src="docs/img/title-light.png" alt="The top of the series page: the Vector Humanities logo box and navigation on ultramarine, the heading Vector Humanities Editions and Contingencies, a button to read The Problem of Contingency, and the covers of the two books" width="860">
 </p>
 
 Vector Humanities publishes two series of books. **Vector Humanities Editions** publishes translations, made by the [vector translation](https://github.com/vector-humanities/vector-translation) method, of works not yet available in English or not available in full. **Contingencies** publishes new short works commissioned by the series, in the humanities and in or about the vector medium. Each book is taken on case by case.
@@ -24,7 +18,7 @@ Every book is free to read and download under the [Creative Commons Attribution 
 
 ## The series
 
-<p align="center"><img src="docs/img/series.png" alt="The two series side by side, each with the head of its imprint page and a sample page in its design: classic for Vector Humanities Editions, organic and vectors for Contingencies" width="860"></p>
+<p align="center"><img src="docs/img/series.png" alt="The two series side by side, each with its description and a sample page in its design: classic for Vector Humanities Editions, organic and vectors for Contingencies" width="860"></p>
 
 | Series | Publishes | Design | Imprint page |
 |---|---|---|---|
@@ -41,7 +35,7 @@ Every book is free to read and download under the [Creative Commons Attribution 
 <i>The Problem of Contingency</i><br>
 偶然性の問題 (Iwanami Shoten, 1935)<br>
 vector translated by David M. Berry<br>
-<sub>Vector Humanities Editions · preliminary edition, version 1.1 · published November 2026</sub><br>
+<sub>Vector Humanities Editions, preliminary edition, version 1.1, published November 2026</sub><br>
 <sub><a href="https://doi.org/10.5281/zenodo.24631692">doi:10.5281/zenodo.24631692</a></sub>
 </td>
 <td width="50%" align="center" valign="top">
@@ -50,7 +44,7 @@ vector translated by David M. Berry<br>
 <i>Historical Psychology of Carnival</i><br>
 with <i>Faith, Love and Industriousness: A Letter to Walther Rathenau</i><br>
 <i>Die Kreatur</i> 2 (1927/28), vector translated by David M. Berry<br>
-<sub>Vector Humanities Editions · pilot</sub>
+<sub>Vector Humanities Editions, pilot</sub>
 </td>
 </tr>
 </table>
@@ -83,7 +77,7 @@ with <i>Faith, Love and Industriousness: A Letter to Walther Rathenau</i><br>
 
 ## This repository
 
-The series page, served by GitHub Pages at [vector-humanities.github.io/books](https://vector-humanities.github.io/books/). It is a single HTML page with no build step: `index.html` and `assets/`. The images in this README are in `docs/img/`.
+The series page, served by GitHub Pages at [vector-humanities.github.io/books](https://vector-humanities.github.io/books/). It is a single HTML page with no build step: `index.html` and `assets/`. It loads the main site's stylesheet (`vector-humanities.github.io/assets/style.css`), so it shares the main site's design: the logo box and navigation, the fonts (Gloock, Literata and Familjen Grotesk) and the light and dark themes; only the styles particular to this page are in `index.html`. The mark is `assets/vh-mark.svg`, from the [main site's brand kit](https://github.com/vector-humanities/vector-humanities.github.io/tree/main/brand). The images in this README are in `docs/img/`.
 
 <p align="center"><img src="docs/img/phone.png" alt="The series page at phone width" width="300"></p>
 
