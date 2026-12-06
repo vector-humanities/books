@@ -26,8 +26,10 @@
   <link rel="stylesheet" href="https://vector-humanities.github.io/assets/style.css?v=15">
   <style>
     /* hero: the two covers on the logo box's ultramarine */
-    .hero.books { min-height: 0; background: linear-gradient(120deg, #1d2770 0%, #141c58 100%); }
+    .hero.books { min-height: 0; background: #1d2770; }
     .hero.books::after { display: none; }
+    /* the navigation boxes are the colour of this hero, so the six links are set as one row */
+    @media (min-width: 901px) { .hero.books .nav-boxes { gap: 4px; } .hero.books .nav-boxes .box { padding: 6px 0; } }
     .hero.books .hero-body { position: relative; z-index: 1; display: grid; grid-template-columns: 1.15fr 1fr; gap: 40px; align-items: center; padding-top: 54px; padding-bottom: 64px; }
     .hero.books .hero-story { padding: 0; }
     .hero.books .hero-head { font-size: 58px; }
@@ -160,7 +162,6 @@
 </header>
 
 <div class="strap wrap">
-  <p class="tag">Two open series of books</p>
   <p class="where">Series editor: David M. Berry, University of Sussex</p>
 </div>
 
@@ -174,7 +175,7 @@
   </section>
 
   <section id="series" class="wrap" aria-labelledby="series-head">
-    <div class="section-bar"><h2 id="series-head">The series</h2><span>Translations and new work</span></div>
+    <div class="section-bar"><h2 id="series-head">The series</h2></div>
       <div class="series">
         <article>
           <h3>Vector Humanities Editions</h3>
@@ -206,7 +207,7 @@
   </section>
 
   <section id="books" class="wrap" aria-labelledby="books-head">
-    <div class="section-bar"><h2 id="books-head">The books</h2><span>Published and in preparation</span></div>
+    <div class="section-bar"><h2 id="books-head">The books</h2></div>
       <p class="catalogue-note"><i>The Problem of Contingency</i> was published on 28 November 2026. The Rang translation is a pilot and has not yet been accepted into the series; its identifiers are assigned as the last step before release.</p>
       <article class="entry">
         <figure>
@@ -257,7 +258,7 @@
   </section>
 
   <section id="procedure" class="wrap" aria-labelledby="procedure-head">
-    <div class="section-bar"><h2 id="procedure-head">From proposal to publication</h2><span>Six steps</span></div>
+    <div class="section-bar"><h2 id="procedure-head">From proposal to publication</h2></div>
       <ol class="procedure">
         <li><p><b>Proposal.</b> A book is proposed from what its working folder already holds: the source edition and its rights, the state of the text, the latest build report, an outline and a sample. The series editor accepts, defers or declines it.</p></li>
         <li><p><b>Text.</b> The translation, or the author's final draft, passes its own checks and is signed off as text. An author or translator other than the series editor first signs a short agreement.</p></li>
@@ -269,7 +270,7 @@
   </section>
 
   <section id="conventions" class="wrap" aria-labelledby="conventions-head">
-    <div class="section-bar"><h2 id="conventions-head">How the books are kept</h2><span>Conventions</span></div>
+    <div class="section-bar"><h2 id="conventions-head">Conventions</h2></div>
       <div class="conventions">
         <figure>
           <img src="assets/kuki-imprint.png" alt="The imprint page of The Problem of Contingency: the Vector Humanities mark, Vector Humanities Editions in italic, VECTOR HUMANITIES in capitals, and at the foot the edition, copyright, licence, DOI, citation and typesetting lines" width="921" height="1382">
@@ -290,11 +291,10 @@
           <dd>A reported fault is recorded in the book's return files with what was found, where, and what was changed, and the correction is published in a new version.</dd>
         </dl>
       </div>
-    </div>
   </section>
 
   <section id="tools" class="wrap" aria-labelledby="tools-head">
-    <div class="section-bar"><h2 id="tools-head">Method and typesetting</h2><span>The tools behind the books</span></div>
+    <div class="section-bar"><h2 id="tools-head">Method and typesetting</h2></div>
       <div class="tools">
         <a href="https://github.com/vector-humanities/vector-translation">
           <img src="assets/vector-translation-mark.svg" alt="">
@@ -305,7 +305,6 @@
           <span><b>Vector Book</b><span>The book design and typesetting tool, which sets each book from its Markdown source files through Pandoc and Typst.</span><span class="url">github.com/vector-humanities/vector-book</span></span>
         </a>
       </div>
-    </div>
   </section>
 
 </main>

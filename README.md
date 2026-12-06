@@ -62,7 +62,7 @@ with <i>Faith, Love and Industriousness: A Letter to Walther Rathenau</i><br>
 5. **Identifiers.** An ISBN for each format and a DOI for the version are written into the book, which is rebuilt and checked once more.
 6. **Publication.** The book and its workings are published, the DOI is registered, and the book is listed on the series page. A correction is published as a new version with its own DOI.
 
-## How the books are kept
+## Conventions
 
 <p align="center"><img src="docs/img/conventions.png" alt="The conventions section of the series page, beside the imprint page of The Problem of Contingency" width="860"></p>
 
